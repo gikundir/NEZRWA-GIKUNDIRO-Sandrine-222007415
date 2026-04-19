@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f4f8;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+a {
+    color: #d77f2a;
+    text-decoration: none;
+}
+
+header {
+    background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+    min-height: 70vh;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.navbar .brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar li {
+    padding: 0.25rem 0.5rem;
+}
+
+.navbar a {
+    color: #fff;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #ffd599;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    margin-bottom: 1.75rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 0.9rem 1.8rem;
+    background: #d77f2a;
+    color: white;
+    border-radius: 50px;
+    font-weight: 700;
+}
+
+main {
+    padding: 3rem 2rem;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 1.75rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    margin-bottom: 0.75rem;
+    color: #2a2a2a;
+}
+
+.card p {
+    color: #515151;
+}
+
+.features {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 1rem 1.1rem;
+    text-align: left;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.menu-table th {
+    background: #f9f0e6;
+    color: #2a2a2a;
+}
+
+.gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.gallery-item {
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+}
+
+.gallery-item img {
+    width: 100%;
+    display: block;
+    transition: transform 0.25s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+.form-card {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.45rem;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border: 1px solid #d4d4d4;
+    border-radius: 10px;
+    background: #fafafa;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+button[type="submit"] {
+    background: #d77f2a;
+    color: white;
+    border: none;
+    padding: 0.95rem 1.8rem;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+button[type="submit"]:hover {
+    background: #c0681f;
+}
+
+.alert {
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.25rem;
+    border-radius: 14px;
+    background: #e8f7e8;
+    color: #216624;
+    border: 1px solid #b7e0b7;
+}
+
+footer {
+    background: #1f1f1f;
+    color: #d7d7d7;
+    padding: 1.5rem 2rem;
+    text-align: center;
+}
+
+.footer-links a {
+    color: #fff;
+    margin: 0 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .hero-content h1 {
+        font-size: 2.25rem;
+    }
+}
